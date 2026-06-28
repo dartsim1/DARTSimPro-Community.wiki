@@ -1,23 +1,51 @@
 # Installation
 
-> 🚧 *This page is a work in progress. Content will be added soon. Want to help shape it? [Open an issue](https://github.com/dartsim1/DARTSimPro-Community/issues/new/choose).*
+DART Sim Pro turns a **tablet or computer** into a realistic cardiac monitor & defibrillator simulator. It's designed for instructors, hospitals, EMS programs, and nursing schools, and is best used on a **tablet (iPad / Android tablet)** or a **Windows/Mac computer** — not a phone.
 
-Install DART Sim Pro on your device. The app is available for iOS, Android, Windows, and macOS.
-
-## iOS / iPadOS
-_TODO: App Store link and steps._
-
-## Android
-_TODO: Play Store link and steps._
-
-## Windows
-_TODO: Download and install steps._
-
-## macOS
-_TODO: Download and install steps._
-
-## System requirements
-_TODO: minimum OS versions and hardware._
+You install the app, then activate it with your license. For activation steps, see **[[Activation and Licensing]]**.
 
 ---
-➡️ Also see: [[Activation and Licensing]] · [[Quick Start]]
+
+## 📲 Download
+
+| Platform | Where to get it |
+|---|---|
+| **iPad / iPhone (iOS · iPadOS)** | [Download on the App Store](https://apps.apple.com/us/app/dart-sim-pro/id6749266877) |
+| **Android tablet** | [Get it on Google Play](https://play.google.com/store/apps/details?id=com.ecgsimulator.dartsimpro) |
+| **Mac (Apple Silicon)** | Available from the same [App Store listing](https://apps.apple.com/us/app/dart-sim-pro/id6749266877) on Macs with Apple Silicon (M‑series chips) |
+| **Windows PC / Mac (desktop)** | Provided through [ecg-simulator.com](https://ecg-simulator.com) — see [[Activation and Licensing]] or contact the DART Sim team for the download |
+
+> 💡 **Tip:** A free **DART Sim Pro Remote** companion app lets you control a session from a second device. iOS/iPadOS users can get it here: [DART Sim Pro Remote on the App Store](https://apps.apple.com/us/app/dart-sim-pro-remote/id6754192410). See **[[Remote Control App]]** for setup.
+
+---
+
+## 🖥️ System Requirements
+
+| Platform | Minimum |
+|---|---|
+| **iOS / iPadOS** | iOS / iPadOS **15.0** or later |
+| **macOS (Apple Silicon)** | A Mac with an Apple Silicon (M‑series) chip, running a macOS version that supports App Store iPad apps |
+| **Android** | _Android tablet — minimum Android version: **TBD** (see open question below)_ |
+| **Windows** | _Windows 10/11 — exact minimum build: **TBD** (see open question below)_ |
+
+**General recommendations**
+- Use a **tablet or larger screen** for the best experience — the simulator UI is designed for tablet/desktop layouts.
+- A stable **Wi‑Fi / local network** connection is recommended, especially when using the Remote Control app or CPR hardware.
+- Keep the app updated to stay current with the latest BLS / ACLS / PALS guidelines and fixes.
+
+---
+
+## ✅ After installing
+
+1. Open the app and **activate your license** → **[[Activation and Licensing]]**
+2. Run your first simulation → **[[Quick Start]]**
+
+---
+
+## Need help?
+
+- Installation or activation trouble? See **[[Troubleshooting]]** or **[[Support and Contact]]**.
+- For purchasing and licensing, visit **[ecg-simulator.com](https://ecg-simulator.com)**.
+
+---
+➡️ Also see: [[Activation and Licensing]] · [[Quick Start]] · [[Remote Control App]]
