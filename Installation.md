@@ -28,9 +28,9 @@ You install the app, then activate it with your license. For activation steps, s
 | Platform | Minimum |
 |---|---|
 | **iOS / iPadOS** | iOS / iPadOS **15.0** or later — runs on iPhone, **iPad recommended** |
-| **Android** | Android **8.0 (Oreo)** or later — runs on phones, **Android tablet recommended** |
-| **Windows** | Windows **10 or Windows 11** (64‑bit) |
-| **macOS** | Available on the [App Store](https://apps.apple.com/app/dart-sim-pro/id6749266877) — see the listing for supported macOS versions |
+| **Android** | Android **9.0 (Pie)** or later — runs on phones, **Android tablet recommended** |
+| **Windows** | Windows **10 version 1809 (build 17763)** or later, including Windows 11 (64‑bit) |
+| **macOS** | **macOS 13 (Ventura)** or later — [App Store](https://apps.apple.com/app/dart-sim-pro/id6749266877) |
 
 **General recommendations**
 - A **larger screen** (tablet or computer) gives the most comfortable experience, though the app runs on phones too.
