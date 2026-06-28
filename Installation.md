@@ -16,7 +16,8 @@ You install the app, then activate it with your license. For activation steps, s
 | **Mac (desktop/laptop)** | [Download on the App Store](https://apps.apple.com/app/dart-sim-pro/id6749266877) |
 
 > 💡 **Tip:** A free **DART Sim Pro Remote** companion app lets you control a session from a second device:
-> [DART Sim Pro Remote on the App Store](https://apps.apple.com/us/app/dart-sim-pro-remote/id6754192410) **(iOS only)**.
+> - **iOS / iPadOS:** [DART Sim Pro Remote on the App Store](https://apps.apple.com/us/app/dart-sim-pro-remote/id6754192410)
+> - **Android:** [DART Sim Pro Remote on Google Play](https://play.google.com/store/apps/details?id=com.egc_simulator.dartsimpro.remote)
 >
 > See **[[Remote Control App]]** for setup.
 
