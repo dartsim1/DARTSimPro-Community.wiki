@@ -13,7 +13,7 @@ You install the app, then activate it with your license. For activation steps, s
 | **iPad / iPhone (iOS · iPadOS)** | [Download on the App Store](https://apps.apple.com/us/app/dart-sim-pro/id6749266877) |
 | **Android tablet** | [Get it on Google Play](https://play.google.com/store/apps/details?id=com.ecgsimulator.dartsimpro) |
 | **Windows PC** | [Get it on the Microsoft Store](https://apps.microsoft.com/detail/9pjnl3kqpgpl) |
-| **Mac (Apple Silicon)** | Available from the same [App Store listing](https://apps.apple.com/us/app/dart-sim-pro/id6749266877) on Macs with Apple Silicon (M‑series chips). For other Mac setups, see [ecg-simulator.com](https://ecg-simulator.com) |
+| **Mac (desktop)** | Provided through [ecg-simulator.com](https://ecg-simulator.com) — see [[Activation and Licensing]] or contact the DART Sim team for the download |
 
 > 💡 **Tip:** A free **DART Sim Pro Remote** companion app lets you control a session from a second device:
 > - **iOS / iPadOS:** [DART Sim Pro Remote on the App Store](https://apps.apple.com/us/app/dart-sim-pro-remote/id6754192410)
@@ -27,10 +27,10 @@ You install the app, then activate it with your license. For activation steps, s
 
 | Platform | Minimum |
 |---|---|
-| **iOS / iPadOS** | iOS / iPadOS **15.0** or later |
-| **macOS (Apple Silicon)** | A Mac with an Apple Silicon (M‑series) chip, running a macOS version that supports App Store iPad apps |
+| **iOS / iPadOS** | iOS / iPadOS **15.0** or later (iPad recommended) |
 | **Android** | Android **8.0 (Oreo)** or later — Android tablet recommended |
 | **Windows** | Windows **10 or Windows 11** (64‑bit) |
+| **macOS** | Available via [ecg-simulator.com](https://ecg-simulator.com) — contact the DART Sim team for supported macOS versions |
 
 **General recommendations**
 - Use a **tablet or larger screen** for the best experience — the simulator UI is designed for tablet/desktop layouts.
