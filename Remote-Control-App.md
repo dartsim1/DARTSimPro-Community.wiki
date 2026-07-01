@@ -1,16 +1,88 @@
 # Remote Control App
 
-> 🚧 *This page is a work in progress. Content will be added soon. Want to help shape it? [Open an issue](https://github.com/dartsim1/DARTSimPro-Community/issues/new/choose).*
+The free **DART Sim Pro Remote** app lets an instructor control a running DART Sim Pro (PRO) session from a phone or a second device over the local network — start/stop scenarios, change rhythms and vitals, give medications, and monitor CPR feedback, all without touching the main device.
 
-Control a DART Sim Pro session from a second device using the DART Sim Remote app over your local network.
-
-## Setup & connection
-See the [Remote Control Connectivity Guide (PDF)](https://github.com/user-attachments/files/29238169/remote-control-connectivity.pdf).
-
-_TODO: step-by-step pairing._
-
-## Troubleshooting the connection
-_TODO._ See also [[Troubleshooting]].
+**Get the Remote app:**
+- **iOS / iPadOS:** [App Store](https://apps.apple.com/us/app/dart-sim-pro-remote/id6754192410)
+- **Android:** [Google Play](https://play.google.com/store/apps/details?id=com.egc_simulator.dartsimpro.remote)
 
 ---
-➡️ Also see: [[CPR Hardware and Bluetooth]] · [[Troubleshooting]]
+
+## How the connection works
+
+PRO and Remote find and talk to each other **over your local network** — no cloud, no accounts. When both are on the same network:
+
+1. Open **DART Sim Pro** on the main device.
+2. Open **DART Sim Pro Remote** on the phone/second device.
+3. Remote automatically **discovers** PRO (it listens for PRO's beacons).
+4. Select your PRO device in the list and **connect**.
+
+Both apps only need to be on the **same local network** — internet is not required for them to communicate.
+
+### Network ports
+
+Remote connection uses two ports. On managed networks, both must be permitted on the subnet where the devices run:
+
+| Port | Protocol | Direction | Purpose |
+|---|---|---|---|
+| **8765** | UDP | Broadcast (PC → all devices on the subnet) | **Discovery** — PRO advertises its presence |
+| **8766** | TCP | Mobile → PC (inbound to the device running PRO) | **Connection** — commands, live updates, heartbeat |
+
+For discovery and connection to work, all devices must be on the **same subnet**, and the network must allow **device-to-device (client-to-client) traffic**.
+
+---
+
+## Connecting on restricted or corporate networks — use a Mobile Hotspot
+
+On corporate, hospital, school, or public Wi-Fi, remote control often fails even when the ports above are open. The two most common blockers are network **policy**, not port rules:
+
+- **Wireless client isolation** — the access point blocks device-to-device traffic (including the discovery broadcast), so Remote never sees PRO.
+- **Cross-subnet / VLAN separation** — Wi-Fi devices and the PRO machine end up on different subnets, so the discovery broadcast never reaches the phone.
+
+Neither can be fixed from within the app — they're set by the site's IT policy.
+
+**The reliable fix: put both devices on a Mobile Hotspot.** A hotspot creates a small, clean, isolated network that you control, bypassing corporate policy with **zero IT involvement**. DART Sim Pro is designed to advertise itself over a hotspot network, so devices joined to the hotspot can discover and connect to PRO just like on a regular LAN.
+
+### Which devices can host a hotspot?
+
+| Platform | Can host a hotspot? | Where |
+|---|---|---|
+| **Windows** (desktop/laptop) | ✅ Yes | Settings → Network & internet → **Mobile hotspot** |
+| **Android** tablet/phone | ✅ Yes | Settings → Network → Hotspot & tethering → **Wi‑Fi hotspot** |
+| **iPad / iPhone** (with cellular) | ✅ Yes | Settings → **Personal Hotspot** |
+| **macOS** (desktop/laptop) | ✅ Yes | System Settings → General → Sharing → **Internet Sharing** |
+| **iPad (Wi‑Fi‑only)** | ❌ No | No cellular radio → no Personal Hotspot. Join a hotspot hosted by another device instead. |
+
+> 💡 The device hosting the hotspot does **not** have to be the one running PRO. Any supported device (or a dedicated travel router) can host — the PRO device and the phone running Remote both **join** it.
+
+### Steps
+
+1. **Turn on a hotspot** on any hosting device from the table above.
+2. **Join the PRO device** to that hotspot's Wi‑Fi.
+3. **Join the Remote phone** to the same hotspot.
+4. Open **DART Sim Pro**, then open **Remote** — it should discover and connect normally.
+
+> 🧳 **No infrastructure at all?** A dedicated **travel router** with nothing plugged into its WAN port makes a robust "offline LAN" — just connect both devices to it.
+
+---
+
+## Troubleshooting the connection
+
+| Symptom | Likely cause | Fix |
+|---|---|---|
+| **"No apps found — waiting for beacons"** | Discovery broadcast (UDP 8765) is blocked by client isolation, or the devices are on different subnets/VLANs | Put both devices on a **Mobile Hotspot** (above) |
+| **Remote finds PRO but won't connect** | The connection port (TCP 8766) is blocked, or a firewall on the PRO device blocks inbound traffic | Allow port 8766 / the app through the firewall, or use a **Mobile Hotspot** |
+| **Worked before, now nothing** | Devices drifted onto different networks (e.g. one rejoined corporate Wi‑Fi) | Confirm **both** devices are on the same hotspot/network |
+
+### A note on licensing
+
+Remote control is only available when PRO holds a **valid license**. License validation needs internet **once**; after that, PRO can run offline for a limited period. A hotspot that shares the host's internet connection conveniently gives the joined devices internet too, so the license can validate normally. See [[Activation and Licensing]].
+
+---
+
+## Reference
+
+- [Remote Control Connectivity Guide (PDF)](https://github.com/user-attachments/files/29238169/remote-control-connectivity.pdf)
+
+---
+➡️ Also see: [[CPR Hardware and Bluetooth]] · [[Troubleshooting]] · [[Activation and Licensing]]
