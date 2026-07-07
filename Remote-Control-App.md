@@ -21,19 +21,25 @@ Both apps only need to be on the **same local network** — internet is not requ
 
 ### ⚠️ Allow the permission prompt on first connection
 
-The first time you use remote control, your device asks permission to use the local network. **You must approve it — if it's dismissed or denied, remote control will not work.** These prompts are required by the operating system and can't be skipped.
+On first use, the operating system may ask permission to use the local network. **If it's dismissed or denied, remote control won't work** — these prompts are required by the OS and can't be skipped. Which prompt you see depends on the device's role:
+
+**On the device running the Remote app (the one you control *from*):**
 
 | Platform | What you'll see | What to do |
 |---|---|---|
-| **iPhone / iPad** | *"DART Sim Pro would like to find and connect to devices on your local network"* | Tap **Allow** |
-| **Mac** | A **Local Network** access prompt | Click **Allow** |
-| **Windows** | **Windows Defender Firewall** — *"Allow DART Sim Pro to communicate on these networks"* | Tick **Private networks** and click **Allow access** |
+| **iPhone / iPad** | *"DART Sim Pro Remote would like to find and connect to devices on your local network"* | Tap **Allow** — **required** to discover PRO |
 | **Android** | *(No prompt — access is granted automatically)* | Nothing to do |
 
-**If you declined, ignored, or never saw the prompt (for any reason), turn the permission on manually:**
-- **iPhone / iPad:** open **Settings**, go to **Privacy & Security**, find **Local Network**, and switch **DART Sim Pro** on. *(The exact menu names vary slightly by iOS version — look for the **Local Network** list under Privacy.)*
-- **Mac:** open **System Settings**, go to **Privacy & Security**, find **Local Network**, and enable **DART Sim Pro**. *(Wording differs a little across macOS versions — look for **Local Network** under Privacy.)*
-- **Windows:** re-open the app and choose **Allow access** on the firewall prompt. If it doesn't reappear, open **Windows Defender Firewall**, go to the **"Allow an app through firewall"** screen, and make sure **DART Sim Pro** is allowed on **Private** networks.
+**On the device running DART Sim Pro (the one being controlled):**
+
+| Platform | What you'll see | What to do |
+|---|---|---|
+| **Windows** | **Windows Defender Firewall** — *"Allow DART Sim Pro to communicate on these networks"* | Tick **Private networks** and click **Allow access** |
+| **iPhone / iPad / Android / Mac** | *(No prompt needed — DART Sim Pro accepts the incoming connection without one)* | Nothing to do |
+
+**If you declined, ignored, or never saw the prompt (for any reason), turn it on manually:**
+- **Remote app on iPhone / iPad:** open **Settings**, go to **Privacy & Security**, find **Local Network**, and switch **DART Sim Pro Remote** on. *(Menu names vary slightly by iOS version — look for the **Local Network** list under Privacy. The app only appears here after it has tried to connect at least once.)*
+- **DART Sim Pro on Windows:** re-open the app and choose **Allow access** on the firewall prompt. If it doesn't reappear, open **Windows Defender Firewall**, go to the **"Allow an app through firewall"** screen, and make sure **DART Sim Pro** is allowed on **Private** networks.
 
 Then restart both apps and try connecting again.
 
@@ -86,16 +92,16 @@ Neither can be fixed from within the app — they're set by the site's IT policy
 
 ## Troubleshooting the connection
 
-> ✅ **Check this first.** By far the most common reason remote control doesn't work is that the **local-network / firewall permission was never granted** — it's easy to miss or accidentally decline the prompt on first launch. Before anything else, confirm the permission is **on** for both apps ([how to set it manually](#️-allow-the-permission-prompt-on-first-connection)), then restart both apps and try again.
+> ✅ **Controlling from an iPhone/iPad? Check this first.** If the **Remote app is on iOS**, the most common reason it can't find PRO is that its **Local Network permission** was declined or missed on first launch. Confirm it's **on** (Settings → Privacy & Security → Local Network → *DART Sim Pro Remote*, [details above](#️-allow-the-permission-prompt-on-first-connection)), then reopen the Remote app. *(Android Remote needs no permission; the PRO/host device doesn't need one either — except allowing the Windows firewall prompt.)*
 >
-> A **Mobile Hotspot** is the **last-resort fallback** — reach for it only after the permission is confirmed, when the network itself blocks device-to-device traffic (corporate/hospital/public Wi‑Fi).
+> A **Mobile Hotspot** is the **fallback** — reach for it once permissions are confirmed but the network itself blocks device-to-device traffic (corporate/hospital/public Wi‑Fi).
 
 Work through these in order:
 
 | # | Symptom | Likely cause | Fix |
 |---|---|---|---|
-| 1 | **"No apps found — waiting for beacons"** | ⭐ **Most common:** the local‑network permission (iPhone/iPad/Mac) or firewall permission (Windows) wasn't granted, so PRO's beacon is blocked on the device itself | **Turn the permission on manually** and restart both apps → [steps above](#️-allow-the-permission-prompt-on-first-connection) |
-| 2 | **"No apps found — waiting for beacons"** *(permission already on)* | The network blocks the discovery broadcast (UDP 8765) — **client isolation**, or the devices are on **different subnets/VLANs** | **Last resort:** put both devices on a **Mobile Hotspot** (above) |
+| 1 | **"No apps found — waiting for beacons"** *(Remote app on iPhone/iPad)* | ⭐ **Most common on iOS:** the Remote app's **Local Network** permission was declined or missed | **Turn it on manually** (Settings → Privacy & Security → Local Network → *DART Sim Pro Remote*), then reopen the app → [steps above](#️-allow-the-permission-prompt-on-first-connection) |
+| 2 | **"No apps found — waiting for beacons"** *(permission already on, or Android Remote)* | The network blocks the discovery broadcast (UDP 8765) — **client isolation**, or the devices are on **different subnets/VLANs** | Put both devices on a **Mobile Hotspot** (above) |
 | 3 | **Remote finds PRO but won't connect** | The connection port (TCP 8766) is blocked, or a firewall on the PRO device blocks inbound traffic | Allow the app / port 8766 through the firewall; if the network blocks it, use a **Mobile Hotspot** |
 | 4 | **Worked before, now nothing** | Devices drifted onto different networks (e.g. one rejoined corporate Wi‑Fi) | Confirm **both** devices are on the same hotspot/network |
 
