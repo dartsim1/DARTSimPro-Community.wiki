@@ -30,7 +30,7 @@ The first time you use remote control, your device asks permission to use the lo
 | **Windows** | **Windows Defender Firewall** — *"Allow DART Sim Pro to communicate on these networks"* | Tick **Private networks** and click **Allow access** |
 | **Android** | *(No prompt — access is granted automatically)* | Nothing to do |
 
-**If you already declined the prompt (or nothing happens), turn the permission on manually:**
+**If you declined, ignored, or never saw the prompt (for any reason), turn the permission on manually:**
 - **iPhone / iPad:** open **Settings**, go to **Privacy & Security**, find **Local Network**, and switch **DART Sim Pro** on. *(The exact menu names vary slightly by iOS version — look for the **Local Network** list under Privacy.)*
 - **Mac:** open **System Settings**, go to **Privacy & Security**, find **Local Network**, and enable **DART Sim Pro**. *(Wording differs a little across macOS versions — look for **Local Network** under Privacy.)*
 - **Windows:** re-open the app and choose **Allow access** on the firewall prompt. If it doesn't reappear, open **Windows Defender Firewall**, go to the **"Allow an app through firewall"** screen, and make sure **DART Sim Pro** is allowed on **Private** networks.
