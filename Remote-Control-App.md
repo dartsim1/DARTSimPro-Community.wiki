@@ -34,12 +34,16 @@ On first use, the operating system may ask permission to use the local network. 
 
 | Platform | What you'll see | What to do |
 |---|---|---|
-| **Windows** | **Windows Defender Firewall** — *"Allow DART Sim Pro to communicate on these networks"* | Tick **Private networks** and click **Allow access** |
-| **iPhone / iPad / Android / Mac** | *(No prompt needed — DART Sim Pro accepts the incoming connection without one)* | Nothing to do |
+| **Windows** | **Windows Defender Firewall** — *"Allow DART Sim Pro to communicate on these networks"* (appears at startup) | Tick **Private networks** and click **Allow access** |
+| **Mac** | *Only if you've turned the macOS firewall on:* *"Do you want the application 'DART Sim Pro' to accept incoming network connections?"* (appears when the Remote app first connects) | Click **Allow** |
+| **iPhone / iPad / Android** | *(No prompt needed — DART Sim Pro accepts the incoming connection without one)* | Nothing to do |
+
+> The macOS firewall is **off by default**, so most Mac users see no prompt at all. The prompt only appears if the firewall has been switched on.
 
 **If you declined, ignored, or never saw the prompt (for any reason), turn it on manually:**
 - **Remote app on iPhone / iPad:** open **Settings**, go to **Privacy & Security**, find **Local Network**, and switch **DART Sim Pro Remote** on. *(Menu names vary slightly by iOS version — look for the **Local Network** list under Privacy. The app only appears here after it has tried to connect at least once.)*
 - **DART Sim Pro on Windows:** re-open the app and choose **Allow access** on the firewall prompt. If it doesn't reappear, open **Windows Defender Firewall**, go to the **"Allow an app through firewall"** screen, and make sure **DART Sim Pro** is allowed on **Private** networks.
+- **DART Sim Pro on Mac:** open **System Settings → Network → Firewall → Options** *(on older macOS: System Preferences → Security & Privacy → Firewall → Firewall Options)* and make sure **DART Sim Pro** is set to **Allow incoming connections**. Simplest of all: if you don't need the firewall, turning it **off** removes the prompt entirely.
 
 Then restart both apps and try connecting again.
 
