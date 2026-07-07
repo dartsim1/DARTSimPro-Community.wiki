@@ -86,12 +86,18 @@ Neither can be fixed from within the app — they're set by the site's IT policy
 
 ## Troubleshooting the connection
 
-| Symptom | Likely cause | Fix |
-|---|---|---|
-| **"No apps found — waiting for beacons"** | Discovery broadcast (UDP 8765) is blocked by client isolation, or the devices are on different subnets/VLANs | Put both devices on a **Mobile Hotspot** (above) |
-| **Remote finds PRO but won't connect** | The connection port (TCP 8766) is blocked, or a firewall on the PRO device blocks inbound traffic | Allow port 8766 / the app through the firewall, or use a **Mobile Hotspot** |
-| **Worked before, now nothing** | Devices drifted onto different networks (e.g. one rejoined corporate Wi‑Fi) | Confirm **both** devices are on the same hotspot/network |
-| **Nothing connects on a specific device** | The local-network / firewall permission was denied or dismissed on first launch | Re-enable it (see [Allow the permission prompt](#️-allow-the-permission-prompt-on-first-connection) above), then restart both apps |
+> ✅ **Check this first.** By far the most common reason remote control doesn't work is that the **local-network / firewall permission was never granted** — it's easy to miss or accidentally decline the prompt on first launch. Before anything else, confirm the permission is **on** for both apps ([how to set it manually](#️-allow-the-permission-prompt-on-first-connection)), then restart both apps and try again.
+>
+> A **Mobile Hotspot** is the **last-resort fallback** — reach for it only after the permission is confirmed, when the network itself blocks device-to-device traffic (corporate/hospital/public Wi‑Fi).
+
+Work through these in order:
+
+| # | Symptom | Likely cause | Fix |
+|---|---|---|---|
+| 1 | **"No apps found — waiting for beacons"** | ⭐ **Most common:** the local‑network permission (iPhone/iPad/Mac) or firewall permission (Windows) wasn't granted, so PRO's beacon is blocked on the device itself | **Turn the permission on manually** and restart both apps → [steps above](#️-allow-the-permission-prompt-on-first-connection) |
+| 2 | **"No apps found — waiting for beacons"** *(permission already on)* | The network blocks the discovery broadcast (UDP 8765) — **client isolation**, or the devices are on **different subnets/VLANs** | **Last resort:** put both devices on a **Mobile Hotspot** (above) |
+| 3 | **Remote finds PRO but won't connect** | The connection port (TCP 8766) is blocked, or a firewall on the PRO device blocks inbound traffic | Allow the app / port 8766 through the firewall; if the network blocks it, use a **Mobile Hotspot** |
+| 4 | **Worked before, now nothing** | Devices drifted onto different networks (e.g. one rejoined corporate Wi‑Fi) | Confirm **both** devices are on the same hotspot/network |
 
 ### A note on licensing
 
