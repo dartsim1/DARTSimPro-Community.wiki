@@ -19,6 +19,24 @@ PRO and Remote find and talk to each other **over your local network** — no cl
 
 Both apps only need to be on the **same local network** — internet is not required for them to communicate.
 
+### ⚠️ Allow the permission prompt on first connection
+
+The first time you use remote control, your device asks permission to use the local network. **You must approve it — if it's dismissed or denied, remote control will not work.** These prompts are required by the operating system and can't be skipped.
+
+| Platform | What you'll see | What to do |
+|---|---|---|
+| **iPhone / iPad** | *"DART Sim Pro would like to find and connect to devices on your local network"* | Tap **Allow** |
+| **Mac** | A **Local Network** access prompt | Click **Allow** |
+| **Windows** | **Windows Defender Firewall** — *"Allow DART Sim Pro to communicate on these networks"* | Tick **Private networks** and click **Allow access** |
+| **Android** | *(No prompt — access is granted automatically)* | Nothing to do |
+
+**If you already tapped "Don't Allow" (or nothing happens):**
+- **iPhone / iPad:** Settings → **Privacy & Security** → **Local Network** → turn **DART Sim Pro** on.
+- **Mac:** System Settings → **Privacy & Security** → **Local Network** → enable **DART Sim Pro**.
+- **Windows:** Re-open the app and click **Allow access** on the firewall prompt, or add an inbound rule for the app. If it doesn't reappear, check Windows Defender Firewall → **Allow an app through firewall**.
+
+Then restart both apps and try connecting again.
+
 ### Network ports
 
 Remote connection uses two ports. On managed networks, both must be permitted on the subnet where the devices run:
@@ -73,6 +91,7 @@ Neither can be fixed from within the app — they're set by the site's IT policy
 | **"No apps found — waiting for beacons"** | Discovery broadcast (UDP 8765) is blocked by client isolation, or the devices are on different subnets/VLANs | Put both devices on a **Mobile Hotspot** (above) |
 | **Remote finds PRO but won't connect** | The connection port (TCP 8766) is blocked, or a firewall on the PRO device blocks inbound traffic | Allow port 8766 / the app through the firewall, or use a **Mobile Hotspot** |
 | **Worked before, now nothing** | Devices drifted onto different networks (e.g. one rejoined corporate Wi‑Fi) | Confirm **both** devices are on the same hotspot/network |
+| **Nothing connects on a specific device** | The local-network / firewall permission was denied or dismissed on first launch | Re-enable it (see [Allow the permission prompt](#️-allow-the-permission-prompt-on-first-connection) above), then restart both apps |
 
 ### A note on licensing
 
