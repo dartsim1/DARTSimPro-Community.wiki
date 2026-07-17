@@ -24,7 +24,7 @@ Licensing and billing are handled outside this community repo. Visit [ecg-simula
 ## Features & Usage
 
 **How do I connect the Remote Control app?**
-See [[Remote Control App]] and the [Remote Control Connectivity Guide (PDF)](https://github.com/user-attachments/files/29238169/remote-control-connectivity.pdf).
+See [[Remote Control App]] and the [Remote Control Connectivity Guide (PDF)](https://raw.githubusercontent.com/wiki/dartsim1/DARTSimPro-Community/remote-control-connectivity.pdf).
 
 **How do I connect CPR training hardware?**
 See [[CPR Hardware and Bluetooth]].

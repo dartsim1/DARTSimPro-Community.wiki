@@ -28,6 +28,6 @@ This community space is where you **report bugs**, **request features**, and **s
 ---
 
 ### Reference downloads
-- [Remote Control Connectivity Guide (PDF)](https://github.com/user-attachments/files/29238169/remote-control-connectivity.pdf)
+- [Remote Control Connectivity Guide (PDF)](https://raw.githubusercontent.com/wiki/dartsim1/DARTSimPro-Community/remote-control-connectivity.pdf)
 
 > 📌 This repository is for community feedback and documentation. It does **not** contain DART Sim Pro source code. For purchasing or licensing, visit [ecg-simulator.com](https://ecg-simulator.com).

@@ -117,7 +117,7 @@ Remote control is only available when PRO holds a **valid license**. License val
 
 ## Reference
 
-- [Remote Control Connectivity Guide (PDF)](https://github.com/user-attachments/files/29238169/remote-control-connectivity.pdf)
+- [Remote Control Connectivity Guide (PDF)](https://raw.githubusercontent.com/wiki/dartsim1/DARTSimPro-Community/remote-control-connectivity.pdf)
 
 ---
 ➡️ Also see: [[CPR Hardware and Bluetooth]] · [[Troubleshooting]] · [[Activation and Licensing]]
