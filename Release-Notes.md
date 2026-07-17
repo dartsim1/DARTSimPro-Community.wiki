@@ -106,7 +106,7 @@ First release available on **Windows** and **iOS (iPad & iPhone)**.
 
 ---
 
-> 📝 **For future releases:** add a new `### Version X — released YYYY‑MM‑DD` block at the **top** of the Releases list, in the same format as the `[ANNOUNCEMENT]` issue (download links, Features, Bug fixes, Remote Control links), link the heading to that release's announcement issue, and add each item's issue title after its `#nnn` link.
+> 📝 **For future releases:** add a new `### Version X — released YYYY‑MM‑DD` block at the **top** of the Releases list, in the same format (download links, Features, Bug fixes, Remote Control links). List each fixed/added item as a `#nnn` link followed by its issue title. No separate announcement issue is needed — this page is the record. *(Older entries link their heading to the announcement issue from when we used to post those; new entries don't need it.)*
 
 ---
 ➡️ Also see: [[Home]] · [[Installation]] · [[FAQ]]
