@@ -7,23 +7,35 @@ Use the table of contents on the right (**▸ Pages / Sidebar**) to navigate, or
 ---
 
 ## 🚀 New here? Start with these
-- **[[Installation]]** — install on iOS, Android, Windows, or Mac
+- **[[Installation]]** — install on iPhone/iPad, Android, Windows, or Mac
 - **[[Activation and Licensing]]** — activate your license
 - **[[Quick Start]]** — run your first simulation in minutes
 
 ## 📖 Using the app
-- **[[Interface Overview]]** · **[[ECG Rhythms]]** · **[[Monitor Defibrillator]]** · **[[Capnography]]**
-- **[[Scenarios]]** (ACLS · PALS · NRP)
-- **[[Remote Control App]]** · **[[CPR Hardware and Bluetooth]]**
+- **[[Interface Overview]]** — the screen and where the controls live
+- **[[ECG Rhythms]]** — 37 stock rhythms
+- **[[Monitor Defibrillator]]** — defibrillation, sync cardioversion, pacing, alarms, 38 medications
+- **[[Capnography]]** — 19 EtCO₂ patterns
+- **[[Scenarios]]** — ~200 cases across ACLS · PALS · NRP
+- **[[Remote Control App]]** — control a session from your phone
+- **[[CPR Hardware and Bluetooth]]** — live compression feedback
+
+## 🛠 Make it your own
+- **[[Creating Your Own Content]]** — build your own rhythms, scenarios, medications and media
+- **[[Backup and Restore]]** — protect your work and move it between devices
+
+## 🎓 Learning
+- **[[Tutorials]]** — step-by-step walkthroughs of the most common workflows
 
 ## 💬 Help us improve
 This community space is where you **report bugs**, **request features**, and **share feedback**:
-- **[[Reporting a Bug]]**
-- **[[Requesting a Feature]]**
-- **[[Submission Tips]]**
+- **[[Reporting a Bug]]** · **[[Requesting a Feature]]** · **[[Submission Tips]]**
 
 ## ❓ Stuck?
 - **[[FAQ]]** · **[[Troubleshooting]]** · **[[Support and Contact]]**
+
+## 📝 What's new
+- **[[Release Notes]]** — latest release: **26.09.04**, adding backup & restore plus a range of stability fixes
 
 ---
 

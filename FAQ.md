@@ -2,37 +2,104 @@
 
 > 📝 *This FAQ is a living document. If your question isn't answered here, [open an issue](https://github.com/dartsim1/DARTSimPro-Community/issues/new/choose) and we'll add it.*
 
+---
+
 ## General
 
 **What is DART Sim Pro?**
-An advanced ECG rhythm and monitor/defibrillator simulator for medical training, supporting CPR, ACLS, PALS, and NRP. It's designed for paramedics, EMTs, nurses, and doctors.
+An advanced ECG rhythm and monitor/defibrillator simulator for medical training, supporting CPR, ACLS, PALS, and NRP. It's designed for paramedics, EMTs, nurses, doctors and the educators who train them.
 
 **Which platforms does it run on?**
-iOS, Android, Windows, and macOS. See [[Installation]].
+iPhone/iPad, Android, Windows and Mac. See [[Installation]] for store links and minimum OS versions.
+
+**Do I need a manikin or proprietary hardware?**
+No. DART Sim Pro runs standalone on a tablet or computer. Optional **SimCPR** Bluetooth hardware adds live CPR compression feedback — see [[CPR Hardware and Bluetooth]].
+
+**Can I run it on a phone?**
+Yes — phones use a compact portrait layout. For teaching a class, a tablet or computer is strongly recommended.
 
 **Is this repository the app itself?**
-No. This is the **community feedback** space. It contains documentation, and is where you report bugs and request features. The app and its license are available at [ecg-simulator.com](https://ecg-simulator.com).
+No. This is the **community feedback** space — documentation, bug reports and feature requests. The app and its license come from [ecg-simulator.com](https://ecg-simulator.com).
+
+---
+
+## Content
+
+**How many rhythms are included?**
+**37** stock ECG rhythms, from normal sinus through AV blocks, VT/VF, Torsades, asystole and toxidrome patterns. You can also build your own. See [[ECG Rhythms]].
+
+**How many scenarios are included?**
+Around **200**, across ACLS (including 2025 cases and MegaCode practice), PALS (practice and testing sets) and NRP. See [[Scenarios]].
+
+**Does it do capnography?**
+Yes — **19 selectable EtCO₂ patterns** including esophageal intubation, obstruction, curare cleft, rebreathing and three asthma severities. See [[Capnography]].
+
+**Can I create my own rhythms and scenarios?**
+Yes — rhythms, 12-lead sets, scenarios, medications and media. See [[Creating Your Own Content]].
+
+**Are X-rays, labs and sounds included?**
+Yes. The media library includes X-rays, lab sheets, lung sounds and case videos, and you can import your own.
+
+---
 
 ## Licensing & Activation
 
 **How do I activate my license?**
-See [[Activation and Licensing]].
+Enter your license key when prompted. Activation needs an internet connection **once**. See [[Activation and Licensing]].
+
+**Does it work offline?**
+Yes. After activation the app runs offline, with a grace period of roughly **30 days** from the last successful online check. Reconnect occasionally so the check can complete.
+
+**Can I buy inside the app?**
+On iPhone/iPad you can take an **annual subscription** through the App Store. On Android, Windows and Mac, use a license key from [ecg-simulator.com](https://ecg-simulator.com).
+
+**My key was rejected but it looks correct.**
+Keys copied from email can carry invisible characters. Since **26.09.04** these are stripped automatically — update to the latest version and try again.
+
+**Can I move my license to a new device?**
+Yes — contact support via [ecg-simulator.com](https://ecg-simulator.com). Note your **custom content** moves separately, via [[Backup and Restore]].
 
 **I have a licensing or billing question — where do I go?**
 Licensing and billing are handled outside this community repo. Visit [ecg-simulator.com](https://ecg-simulator.com) or contact support. See [[Support and Contact]].
 
-## Features & Usage
+---
+
+## Remote Control
 
 **How do I connect the Remote Control app?**
-See [[Remote Control App]] and the [Remote Control Connectivity Guide (PDF)](https://raw.githubusercontent.com/wiki/dartsim1/DARTSimPro-Community/remote-control-connectivity.pdf).
+Put both devices on the same network, open both apps, and on iPhone/iPad **allow the Local Network prompt**. See [[Remote Control App]] and the [Remote Control Connectivity Guide (PDF)](https://raw.githubusercontent.com/wiki/dartsim1/DARTSimPro-Community/remote-control-connectivity.pdf).
 
-**How do I connect CPR training hardware?**
-See [[CPR Hardware and Bluetooth]].
+**Remote can't find the main app — why?**
+On iPhone/iPad, the most common cause is the Remote app's **Local Network** permission being declined or missed. Otherwise the venue's Wi-Fi is likely blocking device-to-device traffic — use a **Mobile Hotspot**.
+
+**Which platforms does the Remote app run on?**
+iPhone/iPad and Android. It's free.
+
+**Does remote control need internet?**
+No — only a shared local network. A hotspot with no internet works fine.
+
+---
+
+## Backup & Content Safety
+
+**Will I lose my custom content if I reinstall?**
+Yes. Stock content returns automatically; content **you created** does not. Take a backup first — see [[Backup and Restore]].
+
+**Does restoring overwrite what's already on the device?**
+No. Restores are **additive** — they add alongside existing content and never overwrite it.
+
+**Does a backup include my license?**
+No. Licensing is handled separately.
+
+---
 
 ## Troubleshooting
 
 **The app is behaving unexpectedly — what should I do?**
-Start with [[Troubleshooting]]. If that doesn't help, [[Reporting a Bug]].
+Update to the latest version first (several stability fixes shipped in **26.09.04**), then see [[Troubleshooting]]. If that doesn't help, [[Reporting a Bug]].
+
+**How do I report a bug or request a feature?**
+Use the issue templates — see [[Reporting a Bug]] and [[Requesting a Feature]].
 
 ---
-➡️ Also see: [[Troubleshooting]] · [[Support and Contact]]
+➡️ Also see: [[Troubleshooting]] · [[Support and Contact]] · [[Release Notes]]
