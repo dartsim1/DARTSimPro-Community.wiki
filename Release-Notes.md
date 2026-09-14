@@ -8,6 +8,28 @@ Numbered links (e.g. `#29`) point to the feature or bug-fix issue for that item.
 
 ## Releases
 
+### Version 26.09.04 — released 2026‑09‑04
+**Download:** [Windows](https://apps.microsoft.com/detail/9pjnl3kqpgpl?hl=en-US&gl=TR) · [iOS](https://apps.apple.com/tn/app/dart-sim-pro/id6749266877) · [Android](https://play.google.com/store/apps/details?id=com.ecgsimulator.dartsimpro&pcampaignid=web_share) · [macOS](https://apps.apple.com/app/dart-sim-pro/id6749266877)
+
+**Features:**
+- [#39](https://github.com/dartsim1/DARTSimPro-Community/issues/39) — Backup & restore for user-created content (rhythms, scenarios, media, meds): export a backup file from Settings and restore it on any device; restores are additive and never overwrite existing content
+- License validation now recovers automatically from an expired or stale token instead of showing an error, and license activation tolerates invisible characters pasted along with the key
+
+**Bug fixes:**
+- [#40](https://github.com/dartsim1/DARTSimPro-Community/issues/40) — Application crashes when navigating self-created scenarios with shortcut keys
+- Entering blank or non-numeric text in the vital-sign, scenario-task and rhythm-editor popups no longer crashes the app
+- SpO2 and blood-pressure waveforms no longer jump after a scenario task change; fixed a crash when starting NIBP
+- Fixed several crashes reported through automatic crash reporting (audio/media player controls, scenario runner, screen capture on iOS and Windows)
+- iPad always stays in landscape, and the on-screen keyboard is dismissed after typing
+
+**Remote Control mobile app:** [Android](https://play.google.com/store/apps/details?id=com.egc_simulator.dartsimpro.remote&hl=en_US) · [iOS](https://apps.apple.com/us/app/dart-sim-pro-remote/id6754192410)
+- Dark theme, matching the main app
+- Action buttons now show an icon with their label
+- Fixed the keypad when selecting a rhythm by number
+- More reliable discovery of the main app on the local network
+
+---
+
 ### Version 26.07.07 — released 2026‑07‑07
 **Download:** [Windows](https://apps.microsoft.com/detail/9pjnl3kqpgpl?hl=en-US&gl=TR) · [iOS](https://apps.apple.com/tn/app/dart-sim-pro/id6749266877) · [Android](https://play.google.com/store/apps/details?id=com.ecgsimulator.dartsimpro&pcampaignid=web_share) · [macOS](https://apps.apple.com/app/dart-sim-pro/id6749266877)
 
@@ -109,4 +131,5 @@ First release available on **Windows** and **iOS (iPad & iPhone)**.
 > 📝 **For future releases:** add a new `### Version X — released YYYY‑MM‑DD` block at the **top** of the Releases list, in the same format (download links, Features, Bug fixes, Remote Control links). List each fixed/added item as a `#nnn` link followed by its issue title. No separate announcement issue is needed — this page is the record. *(Older entries link their heading to the announcement issue from when we used to post those; new entries don't need it.)*
 
 ---
+
 ➡️ Also see: [[Home]] · [[Installation]] · [[FAQ]]
