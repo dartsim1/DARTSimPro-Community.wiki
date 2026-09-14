@@ -1,6 +1,6 @@
 # ECG Rhythms
 
-DART Sim Pro ships with a library of **37 ECG rhythms** covering everything from normal sinus through arrest and toxidrome patterns. You can switch rhythms instantly during manual practice, or have a [[Scenarios|scenario]] change them automatically as it runs.
+DART Sim Pro ships with a library of **37 ECG rhythms** covering everything from normal sinus through arrest and toxidrome patterns. You can switch rhythms instantly during manual practice, or have a [[scenario|Scenarios]] change them automatically as it runs.
 
 You can also **create your own rhythms** — see [[Creating Your Own Content]].
 

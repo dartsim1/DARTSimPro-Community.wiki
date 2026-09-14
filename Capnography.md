@@ -2,7 +2,7 @@
 
 DART Sim Pro includes a full **capnography (EtCO₂)** channel with **19 selectable patterns**, so learners can practise reading the capnogram alongside the ECG — confirming tube placement, spotting obstruction, and recognising deterioration.
 
-Capnography can be driven manually or changed automatically by a [[Scenarios|scenario]] step.
+Capnography can be driven manually or changed automatically by a [[scenario|Scenarios]] step.
 
 ---
 

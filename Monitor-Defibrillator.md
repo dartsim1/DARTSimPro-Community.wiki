@@ -52,7 +52,7 @@ Pacing parameters can also be driven from the [[Remote Control App]].
 
 ## CPR
 
-CPR can be run either as a simulated waveform or driven by real **[[CPR Hardware and Bluetooth|CPR training hardware]]**, giving live compression feedback with a metronome.
+CPR can be run either as a simulated waveform or driven by real **[[CPR training hardware|CPR Hardware and Bluetooth]]**, giving live compression feedback with a metronome.
 
 ---
 
