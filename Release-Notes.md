@@ -8,6 +8,15 @@ Numbered links (e.g. `#29`) point to the feature or bug-fix issue for that item.
 
 ## Releases
 
+### Unreleased — in development
+Items below are finished and awaiting the next release, so they are not in a build you can download yet.
+
+**Features:**
+- The CPR no-compression timeout can now be set as low as 2 seconds. At very low compression rates a 2‑second window can be shorter than the gap between compressions, in which case the display returns to the underlying pulse between them — 5 seconds remains the default
+- The CPR no-compression timeout now applies to **both** SimCPR and PadCPR hardware. Previously it governed SimCPR only and PadCPR always used 5 seconds, so if you have changed this setting it will now take effect for PadCPR as well. The setting is in Settings, now labelled "CPR no compression timeout in seconds"
+
+---
+
 ### Version 26.09.04 — released 2026‑09‑04
 **Download:** [Windows](https://apps.microsoft.com/detail/9pjnl3kqpgpl?hl=en-US&gl=TR) · [iOS](https://apps.apple.com/tn/app/dart-sim-pro/id6749266877) · [Android](https://play.google.com/store/apps/details?id=com.ecgsimulator.dartsimpro&pcampaignid=web_share) · [macOS](https://apps.apple.com/app/dart-sim-pro/id6749266877)
 
