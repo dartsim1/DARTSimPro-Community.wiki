@@ -12,6 +12,11 @@ Numbered links (e.g. `#29`) point to the feature or bug-fix issue for that item.
 Items below are finished and awaiting the next release, so they are not in a build you can download yet.
 
 **Features:**
+- **Medication groups.** You can now organise medications into your own tabs — an ACLS tab, a PALS tab, one per profession, whatever suits how you teach. Create and name groups in Settings → Medication Groups → Manage, and tick which of the built-in medications each one should show. The same medication can appear in as many groups as you like, so Epinephrine can sit in ACLS and PALS at once.
+
+  The Meds dialog now opens on a **Stock** tab listing every built-in medication, followed by a tab for each group you create. Add your own medications from a group's tab — they belong to that group, and are shown with a highlight so you can tell them apart from the built-in ones. The Stock tab is read-only: there is nothing on it that can change or delete a medication, which keeps it safe to use during a running scenario.
+
+  Medications you had already added are moved into a group called "My Medications" the first time you open this version, so nothing is lost. Groups are included in backups, and restoring a backup adds to your existing groups rather than replacing them.
 - The CPR no-compression timeout can now be set as low as 2 seconds. At very low compression rates a 2‑second window can be shorter than the gap between compressions, in which case the display returns to the underlying pulse between them — 5 seconds remains the default
 - The CPR no-compression timeout now applies to **both** SimCPR and PadCPR hardware. Previously it governed SimCPR only and PadCPR always used 5 seconds, so if you have changed this setting it will now take effect for PadCPR as well. The setting is in Settings, now labelled "CPR no compression timeout in seconds"
 
