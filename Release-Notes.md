@@ -1,8 +1,6 @@
 # Release Notes
 
-What's new in DART Sim Pro. Each release below mirrors its **[ANNOUNCEMENT]** issue — the original announcement issues stay open for discussion; this page is the running, at-a-glance history. Newest first.
-
-Numbered links (e.g. `#29`) point to the feature or bug-fix issue for that item.
+What's new in DART Sim Pro, newest first. Numbered links (e.g. `#29`) point to the community issue for that item.
 
 ---
 
