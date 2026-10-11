@@ -35,7 +35,7 @@ This community space is where you **report bugs**, **request features**, and **s
 - **[[FAQ]]** · **[[Troubleshooting]]** · **[[Support and Contact]]**
 
 ## 📝 What's new
-- **[[Release Notes]]** — latest release: **26.09.04**, adding backup & restore plus a range of stability fixes
+- **[[Release Notes]]** — latest release: **26.10.10**, adding medication groups, keyboard shortcuts on iPad/Android/Mac and EtCO2 in kPa, plus a range of fixes
 
 ---
 

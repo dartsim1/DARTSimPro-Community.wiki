@@ -8,8 +8,8 @@ Numbered links (e.g. `#29`) point to the feature or bug-fix issue for that item.
 
 ## Releases
 
-### Unreleased — in development
-Items below are finished and awaiting the next release, so they are not in a build you can download yet.
+### Version 26.10.10 — released 2026‑10‑10
+**Download:** [Windows](https://apps.microsoft.com/detail/9pjnl3kqpgpl?hl=en-US&gl=TR) · [iOS](https://apps.apple.com/tn/app/dart-sim-pro/id6749266877) · [Android](https://play.google.com/store/apps/details?id=com.ecgsimulator.dartsimpro&pcampaignid=web_share) · [macOS](https://apps.apple.com/app/dart-sim-pro/id6749266877)
 
 **Features:**
 - **Medication groups.** You can now organise medications into your own tabs — an ACLS tab, a PALS tab, one per profession, whatever suits how you teach. Create and name groups in Settings → Medication Groups → Manage, and tick which of the built-in medications each one should show. The same medication can appear in as many groups as you like, so Epinephrine can sit in ACLS and PALS at once.
@@ -17,8 +17,32 @@ Items below are finished and awaiting the next release, so they are not in a bui
   The Meds dialog now opens on a **Stock** tab listing every built-in medication, followed by a tab for each group you create. Add your own medications from a group's tab — they belong to that group, and are shown with a highlight so you can tell them apart from the built-in ones. The Stock tab is read-only: there is nothing on it that can change or delete a medication, which keeps it safe to use during a running scenario.
 
   Medications you had already added are moved into a group called "My Medications" the first time you open this version, so nothing is lost. Groups are included in backups, and restoring a backup adds to your existing groups rather than replacing them.
+- **Keyboard shortcuts on iPad, Android tablets and Mac.** A physical keyboard (Bluetooth or USB) now drives the same shortcuts as on Windows — start and step through scenarios, adjust vitals, charge and shock. Help shows the full shortcut chart on every platform, with a note where a plug-in keyboard is needed.
+- **EtCO2 in mmHg or kPa.** Choose the unit in Settings. The display, the entry popups, the scenario task editor and the alarm limits all follow it; your stored values are unchanged when you switch.
+- **Draw your own ECG.** A new section in Settings links to the online Rhythm Creator and its tutorial.
+- **Zoom uploaded photos** with pinch, drag and the mouse wheel.
+- **Media buttons toggle** on and off and follow the current scenario task, and scenario media no longer starts playing by itself. Audio plays without opening a player window, on every platform.
+- The **CCF score** in the CPR panels is twice as large and easier to read from a distance.
 - The CPR no-compression timeout can now be set as low as 2 seconds. At very low compression rates a 2‑second window can be shorter than the gap between compressions, in which case the display returns to the underlying pulse between them — 5 seconds remains the default
 - The CPR no-compression timeout now applies to **both** SimCPR and PadCPR hardware. Previously it governed SimCPR only and PadCPR always used 5 seconds, so if you have changed this setting it will now take effect for PadCPR as well. The setting is in Settings, now labelled "CPR no compression timeout in seconds"
+- The Mac app now requires **macOS 14 Sonoma** or later.
+
+**Bug fixes:**
+- **Android: "License Verification Failed" after a system update.** On some Android devices a system update could make the app ask for license verification again. The app now identifies the device in a way that stays the same across system and app updates, and affected devices recover automatically the first time this version starts.
+- Keyboard shortcuts stopped working after a popup opened from inside another popup (for example Settings → Pacer Parameters) until the app was restarted.
+- Holding a key down no longer repeats the shortcut over and over.
+- A shock is now only counted when the defibrillator is charged.
+- The CPR heart button now follows the actual CPR state.
+- Shock Standby Rhythms are kept when the app restarts or is reset, and changing them can no longer close the app.
+- The heart-rate value no longer goes blank.
+- The +/− buttons can switch on a vital that is off, and an off temperature starts at its default value.
+- On phones, the Backup & Restore buttons wrap so Restore can always be reached.
+- The scenario group tabs, the rhythm tiles in the Rhythm Manager and the medication buttons are no longer cut off at the bottom, and every scenario group tab is visible without scrolling.
+
+**Remote Control mobile app:** [Android](https://play.google.com/store/apps/details?id=com.egc_simulator.dartsimpro.remote&hl=en_US) · [iOS](https://apps.apple.com/us/app/dart-sim-pro-remote/id6754192410)
+- **Give a medication** from the Remote.
+- **Manage Shock Standby Rhythms** from the Remote.
+- The Remote now checks which features the connected app supports and only offers those, so mixing app versions is safe.
 
 ---
 
