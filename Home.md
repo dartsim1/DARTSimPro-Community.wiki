@@ -1,13 +1,13 @@
 # DART Sim Pro — Documentation
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/dartsim1/DARTSimPro-Community/ios27-notice.svg" alt="Known issue: on iOS / iPadOS 27 the app closes right after launch. Fix 26.10.13 is in App Store review." width="900"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/dartsim1/DARTSimPro-Community/ios27-fixed.svg" alt="Fixed: the iOS / iPadOS 27 launch crash is fixed in version 26.10.13. Please update from the App Store." width="900"></p>
 
-> ## ⚠️ Known issue: iPhone & iPad on iOS / iPadOS 27
-> **DART Sim Pro 26.10.10 (and the matching DART Sim Pro Remote) closes a couple of seconds after launch on iPhones and iPads running iOS / iPadOS 27.** Devices on iOS / iPadOS 26 or earlier, Android, Windows and Mac are **not** affected.
+> ## ✅ Fixed: iPhone & iPad on iOS / iPadOS 27
+> **The crash at launch on iPhones and iPads running iOS / iPadOS 27 is fixed in version 26.10.13 of DART Sim Pro and DART Sim Pro Remote, now available on the App Store.**
 >
-> **The fix, version 26.10.13, has been submitted to Apple and is awaiting App Store review.** It will arrive as a normal App Store update, with no reinstall or re-activation needed.
+> **What to do:** open the App Store, go to your account's updates and update both apps to **26.10.13** or later. No reinstall or re-activation is needed: your licence and your content stay as they are.
 >
-> **Haven't updated yet?** If your iPhone/iPad is on iOS 27 and the app still works, hold off on updating until 26.10.13 is available.
+> Devices on iOS / iPadOS 26 or earlier, Android and Windows were never affected.
 
 ---
 

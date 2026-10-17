@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="84" viewBox="0 0 900 84" role="img" aria-label="Fixed: the iOS / iPadOS 27 launch crash is fixed in version 26.10.13. Please update from the App Store.">
+  <rect x="2" y="2" width="896" height="80" rx="12" fill="#2e7d32" stroke="#c8e6c9" stroke-width="3">
+    <animate attributeName="fill" values="#2e7d32;#43a047;#2e7d32" dur="1.6s" repeatCount="indefinite"/>
+  </rect>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#ffffff" text-anchor="middle">
+    <text x="450" y="38" font-size="24" font-weight="800">
+      FIXED: iOS / iPadOS 27 launch crash — fixed in version 26.10.13
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
+    </text>
+    <text x="450" y="66" font-size="17" font-weight="600">Please update DART Sim Pro and DART Sim Pro Remote from the App Store</text>
+  </g>
+</svg>
