@@ -1,16 +1,5 @@
 # DART Sim Pro — Documentation
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/dartsim1/DARTSimPro-Community/ios27-fixed.svg" alt="Fixed: the iOS / iPadOS 27 launch crash is fixed in version 26.10.13. Please update from the App Store." width="900"></p>
-
-> ## ✅ Fixed: iPhone & iPad on iOS / iPadOS 27
-> **The crash at launch on iPhones and iPads running iOS / iPadOS 27 is fixed in version 26.10.13 of DART Sim Pro and DART Sim Pro Remote, now available on the App Store.**
->
-> **What to do:** open the App Store, go to your account's updates and update both apps to **26.10.13** or later. No reinstall or re-activation is needed: your licence and your content stay as they are.
->
-> Devices on iOS / iPadOS 26 or earlier, Android and Windows were never affected.
-
----
-
 Welcome to the official **DART Sim Pro** documentation wiki. DART Sim Pro is an advanced ECG rhythm and monitor/defibrillator simulator built for medical professionals — paramedics, EMTs, nurses, and doctors — to enhance training in **CPR, ACLS, PALS, and NRP**.
 
 Use the table of contents on the right (**▸ Pages / Sidebar**) to navigate, or start with one of the quick links below.

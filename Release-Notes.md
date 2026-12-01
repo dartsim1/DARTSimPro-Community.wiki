@@ -6,6 +6,30 @@ What's new in DART Sim Pro, newest first. Numbered links (e.g. `#29`) point to t
 
 ## Releases
 
+### Unreleased — in testing
+Items below are finished and in store testing for the next release, so they are not in a build you can download yet.
+
+**Features:**
+- **Device looks (tablets and computers).** Choose how the monitor looks: Classic DART Sim Pro, a LIFEPAK 35-style screen or a ZOLL X Series-style screen, in Settings → Device look. The new look opens the next time the app starts. Each look has its own energy steps, pacer ranges and controls, and a charge that is not used disarms itself after 60 seconds.
+- **A shock shows on the ECG trace** in every look.
+- **Control DART Sim Pro over Bluetooth** ([#41](https://github.com/dartsim1/DARTSimPro-Community/issues/41)). The DART Sim Pro Remote connects over Bluetooth as well as Wi-Fi, so no shared network is needed. On Windows, the connection stays up while DART Sim Pro is minimized.
+- **Medications:** a Groups key and folder-style tabs.
+
+**Bug fixes:**
+- The pulse stays flat during VF and asystole, whatever heart rate is set.
+- The Charge button stops blinking when the charger returns to Ready.
+- Rhythms 32 and 33 are abbreviated LQT and SQT, as on the iPad.
+- Windows: keyboard shortcuts no longer fire while you type in a text box.
+- Android: the status bar uses the app's colours.
+
+**Remote Control mobile app:**
+- Connect to DART Sim Pro over Bluetooth as well as Wi-Fi. This needs the matching DART Sim Pro version; older versions still connect over Wi-Fi.
+- The pacer controls follow the look chosen on DART Sim Pro.
+
+*LIFEPAK is a registered trademark of Stryker. ZOLL and X Series are registered trademarks of ZOLL Medical Corporation. DART Sim Pro is not affiliated with, sponsored or endorsed by them. The device looks are simulations for training only.*
+
+---
+
 ### Version 26.10.10 — released 2026‑10‑10
 **Download:** [Windows](https://apps.microsoft.com/detail/9pjnl3kqpgpl?hl=en-US&gl=TR) · [iOS](https://apps.apple.com/tn/app/dart-sim-pro/id6749266877) · [Android](https://play.google.com/store/apps/details?id=com.ecgsimulator.dartsimpro&pcampaignid=web_share) · [macOS](https://apps.apple.com/app/dart-sim-pro/id6749266877)
 
