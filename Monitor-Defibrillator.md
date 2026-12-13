@@ -4,6 +4,19 @@ DART Sim Pro turns your device into a realistic **cardiac monitor and defibrilla
 
 ---
 
+## Device looks
+
+On tablets and computers you can choose how the monitor looks in **Settings → Device look**: **Classic DART Sim Pro**, or one of 17 looks styled after well-known defibrillators and patient monitors (LIFEPAK-, ZOLL-, Philips-, Schiller-, corpuls-, MEDUCORE-, BeneHeart-, cardiolife- and GE CARESCAPE-style). On phones the looks open in landscape; Classic stays in portrait.
+
+- The new look opens the **next time the app starts**.
+- Each look has its own energy steps, pacer ranges and controls, and an unused charge disarms itself after 60 seconds.
+- On the patient-monitor looks, defibrillation and pacing are opened from the instructor menu.
+- The rest of this page describes the Classic look; the clinical behaviour is the same in every look.
+
+*The product names used to describe the device looks are trademarks of their respective owners. DART Sim Pro is not affiliated with, sponsored or endorsed by them. The device looks are simulations for training only. The full notice is in the app's Settings and Help, and in the [[Release Notes]].*
+
+---
+
 ## The monitor display
 
 The monitor shows the live patient state:

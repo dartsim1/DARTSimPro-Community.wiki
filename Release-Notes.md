@@ -6,27 +6,38 @@ What's new in DART Sim Pro, newest first. Numbered links (e.g. `#29`) point to t
 
 ## Releases
 
-### Unreleased — in testing
-Items below are finished and in store testing for the next release, so they are not in a build you can download yet.
+### Version 26.12.13 — released 2026‑12‑13
+**Download:** [Windows](https://apps.microsoft.com/detail/9pjnl3kqpgpl?hl=en-US&gl=TR) · [iOS](https://apps.apple.com/tn/app/dart-sim-pro/id6749266877) · [Android](https://play.google.com/store/apps/details?id=com.ecgsimulator.dartsimpro&pcampaignid=web_share) · [macOS](https://apps.apple.com/app/dart-sim-pro/id6749266877)
+
+On Android this release is version 26.12.14: the same features, plus a fix that keeps the app available on tablets and Chromebooks without a camera.
 
 **Features:**
-- **Device looks (tablets and computers).** Choose how the monitor looks: Classic DART Sim Pro, a LIFEPAK 35-style screen or a ZOLL X Series-style screen, in Settings → Device look. The new look opens the next time the app starts. Each look has its own energy steps, pacer ranges and controls, and a charge that is not used disarms itself after 60 seconds.
-- **A shock shows on the ECG trace** in every look.
+- **Eighteen device looks.** Choose how the monitor looks in Settings → Device look: Classic DART Sim Pro, or one of 17 looks styled after well-known defibrillators and patient monitors:
+  - LIFEPAK 35-style, LIFEPAK 20-style and LIFEPAK 15-style;
+  - ZOLL X Series-style, ZOLL R Series-style, ZOLL Zenix-style and ZOLL Propaq MD-style;
+  - Philips MRx-style, Philips Efficia DFM100-style, Philips MX800-style and Philips MP70-style;
+  - Schiller Touch 7-style, corpuls3-style, MEDUCORE Standard²-style, BeneHeart D30-style, cardiolife EMS-1052-style and GE CARESCAPE B40-style.
+
+  The new look opens the next time the app starts. Each look has its own energy steps, pacer ranges and controls, and a charge that is not used disarms itself after 60 seconds. On the patient-monitor looks, defibrillation and pacing are opened from the instructor menu. On phones the looks open in landscape, while Classic stays in portrait.
+- **A shock shows on the ECG trace**, and pacer spikes show, in every look.
+- **Spanish**, including all device looks. DART Sim Pro follows your device's language: Spanish when the system is set to Spanish, otherwise English. There is nothing to set in the app. The terms match the DART Sim iPad app (FC, PNI, RCP, DEA, CARGAR, DESCARGA).
 - **Control DART Sim Pro over Bluetooth** ([#41](https://github.com/dartsim1/DARTSimPro-Community/issues/41)). The DART Sim Pro Remote connects over Bluetooth as well as Wi-Fi, so no shared network is needed. On Windows, the connection stays up while DART Sim Pro is minimized.
 - **Medications:** a Groups key and folder-style tabs.
 
 **Bug fixes:**
 - The pulse stays flat during VF and asystole, whatever heart rate is set.
+- The energy shown is the selected energy as soon as the defibrillator is charged.
 - The Charge button stops blinking when the charger returns to Ready.
 - Rhythms 32 and 33 are abbreviated LQT and SQT, as on the iPad.
 - Windows: keyboard shortcuts no longer fire while you type in a text box.
 - Android: the status bar uses the app's colours.
+- Fixed a crash when a media audio clip finished playing.
 
-**Remote Control mobile app:**
+**Remote Control mobile app** (iOS 26.12.12, Android 26.12.13)**:**
 - Connect to DART Sim Pro over Bluetooth as well as Wi-Fi. This needs the matching DART Sim Pro version; older versions still connect over Wi-Fi.
 - The pacer controls follow the look chosen on DART Sim Pro.
 
-*LIFEPAK is a registered trademark of Stryker. ZOLL and X Series are registered trademarks of ZOLL Medical Corporation. DART Sim Pro is not affiliated with, sponsored or endorsed by them. The device looks are simulations for training only.*
+*The product names used to describe the device looks are trademarks of their respective owners, including Stryker, ZOLL Medical Corporation, Koninklijke Philips N.V., SCHILLER AG, GS Elektromedizinische Geräte G. Stemple GmbH, Shenzhen Mindray Bio-Medical Electronics Co., Ltd., Nihon Kohden Corporation, GE HealthCare, Welch Allyn, Inc. and WEINMANN Emergency Medical Technology GmbH + Co. KG. DART Sim Pro is not affiliated with, sponsored or endorsed by them. The device looks are simulations for training only.*
 
 ---
 

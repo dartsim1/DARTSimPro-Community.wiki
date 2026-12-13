@@ -15,6 +15,12 @@ iPhone/iPad, Android, Windows and Mac. See [[Installation]] for store links and 
 **Do I need a manikin or proprietary hardware?**
 No. DART Sim Pro runs standalone on a tablet or computer. Optional **SimCPR** Bluetooth hardware adds live CPR compression feedback — see [[CPR Hardware and Bluetooth]].
 
+**Which languages does it support?**
+English and Spanish. The app follows your device's language: Spanish when the system is set to Spanish, otherwise English. There is nothing to set in the app.
+
+**Can I make the monitor look like the device we use?**
+Yes — on tablets and computers, choose one of 18 device looks in Settings → Device look. See [[Monitor Defibrillator|Monitor-Defibrillator#device-looks]].
+
 **Can I run it on a phone?**
 Yes — phones use a compact portrait layout. For teaching a class, a tablet or computer is strongly recommended.
 
@@ -77,6 +83,9 @@ iPhone/iPad and Android. It's free.
 
 **Does remote control need internet?**
 No — only a shared local network. A hotspot with no internet works fine.
+
+**Can the Remote connect without Wi‑Fi?**
+Yes — over **Bluetooth**, with DART Sim Pro 26.12 or later. Turn Bluetooth on on both devices and pick the simulator marked **Bluetooth** in the Remote's list. See [[Remote Control App|Remote-Control-App#connecting-over-bluetooth]].
 
 ---
 

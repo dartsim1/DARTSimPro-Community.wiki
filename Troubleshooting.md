@@ -23,7 +23,7 @@ On corporate, hospital, school, or public Wi-Fi, the Remote app often can't disc
 
 **If the permission is on** (or you're on Android), the network itself is likely blocking device-to-device traffic — **wireless client isolation** or **cross-subnet/VLAN separation**.
 
-**Fallback:** put both the PRO device and the Remote phone on a **Mobile Hotspot**, which creates a clean isolated network with no IT involvement.
+**Fallback:** connect **over Bluetooth** instead (DART Sim Pro 26.12 or later), or put both the PRO device and the Remote phone on a **Mobile Hotspot**, which creates a clean isolated network with no IT involvement.
 
 - *"No apps found — waiting for beacons"* → the Remote app's permission, or a blocked discovery broadcast (UDP 8765).
 - *Finds PRO but won't connect* → connection port (TCP 8766) or a firewall is blocking it.

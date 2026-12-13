@@ -1,6 +1,6 @@
 # Remote Control App
 
-The free **DART Sim Pro Remote** app lets an instructor control a running DART Sim Pro (PRO) session from a phone or a second device over the local network — start/stop scenarios, change rhythms and vitals, give medications, and monitor CPR feedback, all without touching the main device.
+The free **DART Sim Pro Remote** app lets an instructor control a running DART Sim Pro (PRO) session from a phone or a second device over Wi‑Fi or Bluetooth — start/stop scenarios, change rhythms and vitals, give medications, and monitor CPR feedback, all without touching the main device.
 
 **Get the Remote app:**
 - **iOS / iPadOS:** [App Store](https://apps.apple.com/us/app/dart-sim-pro-remote/id6754192410)
@@ -18,6 +18,19 @@ PRO and Remote find and talk to each other **over your local network** — no cl
 4. Select your PRO device in the list and **connect**.
 
 Both apps only need to be on the **same local network** — internet is not required for them to communicate.
+
+### Connecting over Bluetooth
+
+No shared network? The Remote can also connect **over Bluetooth**, so venue Wi‑Fi doesn't matter.
+
+1. Turn **Bluetooth on** on both devices and open **DART Sim Pro** on the main device.
+2. Open **DART Sim Pro Remote**. Simulators in Bluetooth range appear in the list marked **Bluetooth**, next to any found over Wi‑Fi.
+3. Select it and **connect**. Everything works the same as over Wi‑Fi.
+
+- Allow the **Bluetooth** permission when asked (Android calls it **Nearby devices**), on the Remote and on the DART Sim Pro device.
+- Bluetooth needs DART Sim Pro **26.12 or later**; older versions still connect over Wi‑Fi.
+- Stay within normal Bluetooth range — the same room is ideal.
+- On Windows and Mac, the connection stays up while DART Sim Pro is minimized or behind other windows.
 
 ### ⚠️ Allow the permission prompt on first connection
 
