@@ -6,7 +6,7 @@ DART Sim Pro turns your device into a realistic **cardiac monitor and defibrilla
 
 ## Device looks
 
-On tablets and computers you can choose how the monitor looks in **Settings → Device look**: **Classic DART Sim Pro**, or one of 17 looks styled after well-known defibrillators and patient monitors (LIFEPAK-, ZOLL-, Philips-, Schiller-, corpuls-, MEDUCORE-, BeneHeart-, cardiolife- and GE CARESCAPE-style). On phones the looks open in landscape; Classic stays in portrait.
+You can choose how the monitor looks in **Settings → Device look**: **Classic DART Sim Pro**, or one of 17 looks styled after well-known defibrillators and patient monitors (LIFEPAK-, ZOLL-, Philips-, Schiller-, corpuls-, MEDUCORE-, BeneHeart-, cardiolife- and GE CARESCAPE-style). The looks work on tablets, computers and phones; on a phone a device look opens in landscape, while Classic stays in portrait.
 
 - The new look opens the **next time the app starts**.
 - Each look has its own energy steps, pacer ranges and controls, and an unused charge disarms itself after 60 seconds.
@@ -25,7 +25,7 @@ The monitor shows the live patient state:
 |---|---|
 | **ECG rhythm strip** | Any of the 37 [[ECG Rhythms]] |
 | **Heart rate** | Derived from the running rhythm |
-| **SpO₂** | With pulse waveform, or flat for a pulseless patient |
+| **SpO₂** | With pulse waveform. During VF and asystole the pulse stays flat automatically, whatever heart rate is set |
 | **Blood pressure** | Continuous trace plus **NIBP** measurement on demand |
 | **Capnography (EtCO₂)** | Waveform, numeric value and respiratory rate — see [[Capnography]] |
 | **Temperature** | In °F or °C |
@@ -41,9 +41,9 @@ Alarm limits can be set per channel, and the monitor sounds when a value moves o
 
 The defibrillator supports the full teaching sequence:
 
-- **Energy selection** — from **1 to 360 J**, covering adult and paediatric practice
+- **Energy selection** — from **1 to 360 J** in the Classic look, covering adult and paediatric practice (each device look uses its own energy steps)
 - **Charge** — with the charging tone learners expect
-- **Shock** — delivered to the patient, with the rhythm responding accordingly
+- **Shock** — delivered to the patient, with the rhythm responding accordingly. The shock shows on the ECG trace, in every look.
 - **Synchronised cardioversion** — sync mode with the marker tone on the R wave
 - **AED-style prompts** — "analysing heart rhythm", "shock advised" / "no shock advised", "press shock button" voice prompts for BLS-level teaching
 
@@ -56,6 +56,7 @@ A **shock-standby rhythm** can be set, so the instructor decides in advance what
 Transcutaneous pacing is fully modelled:
 
 - Set the **pacer rate** and **output**
+- **Pacer spikes** show on the ECG trace, in every look
 - Watch for **electrical and mechanical capture**
 - Practise pacing an unstable bradycardia through to a perfusing rhythm
 
@@ -87,7 +88,16 @@ Adenosine · Albuterol · Amiodarone · Antibiotics · Antipyretics · Aspirin �
 
 </details>
 
-You can add your own medications too — see [[Creating Your Own Content]].
+### Medication groups
+
+The Meds window is organised into **folder-style tabs**:
+
+- **Stock** — every built-in medication. It's **read-only**: nothing on it can change or delete a medication, so it's safe to use during a running scenario.
+- **Your groups** — one tab per group you create: an ACLS tab, a PALS tab, one per profession, whatever suits how you teach.
+
+Create, rename and remove groups with the **Groups** key on the Meds window (in every device look), or in **Settings → Medication Groups → Manage**. For each group, tick which built-in medications it should show — the same medication can sit in as many groups as you like, so Epinephrine can be in ACLS and PALS at once.
+
+You can also add **your own medications** from a group's tab; they belong to that group and are highlighted so you can tell them apart from the built-in ones — see [[Creating Your Own Content]]. Groups are included in [[backups|Backup and Restore]].
 
 ---
 

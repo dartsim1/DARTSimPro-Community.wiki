@@ -60,8 +60,8 @@ Alongside the rhythm you can set **heart rate**, **blood pressure**, **SpO₂**,
 - Bundle Branch Block
 - Left Bundle Branch Block
 - Low Voltage
-- Prolonged QT Interval
-- Short QT Interval
+- Prolonged QT Interval *(shown as LQT)*
+- Short QT Interval *(shown as SQT)*
 - Osborne (J) Wave — hypothermia
 
 ### Special states & toxidromes
@@ -74,7 +74,7 @@ Alongside the rhythm you can set **heart rate**, **blood pressure**, **SpO₂**,
 
 For the selected rhythm you can adjust the **heart rate** and the accompanying vital signs. A rhythm plus its vitals is what a scenario step stores, so the same controls you use manually are the ones a scenario drives automatically.
 
-**Pulseless rhythms** — VF, VT (pulseless), Asystole and PEA presentations pair naturally with a flat blood-pressure and SpO₂ trace, letting learners confirm pulselessness from the monitor. See [[Monitor Defibrillator]] for shock, sync and pacing.
+**Pulseless rhythms** — VF, VT (pulseless), Asystole and PEA presentations pair naturally with a flat blood-pressure and SpO₂ trace, letting learners confirm pulselessness from the monitor. During **VF and asystole** the pulse stays flat automatically, whatever heart rate is set. See [[Monitor Defibrillator]] for shock, sync and pacing.
 
 ---
 

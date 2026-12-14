@@ -23,6 +23,7 @@ A backup captures the content **you created** — not the stock library (which t
 | **Custom rhythms** | Including the waveform/beat-shape images they depend on, so a restored rhythm draws correctly |
 | **Custom scenarios** | Your saved cases and their steps |
 | **Custom medications** | Drugs you added, with their routes and dose units |
+| **Medication groups** | Your medication tabs and which built-in medications each one shows. Restoring adds to your existing groups rather than replacing them |
 | **Custom media** | Images, audio and video you imported (X-rays, lab sheets, lung sounds, case videos) |
 
 Your **license is not part of a backup** — activation is handled separately. See [[Activation and Licensing]].

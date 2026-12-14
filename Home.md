@@ -12,12 +12,12 @@ Use the table of contents on the right (**▸ Pages / Sidebar**) to navigate, or
 - **[[Quick Start]]** — run your first simulation in minutes
 
 ## 📖 Using the app
-- **[[Interface Overview]]** — the screen and where the controls live
+- **[[Interface Overview]]** — the screen, device looks, keyboard shortcuts and where the controls live
 - **[[ECG Rhythms]]** — 37 stock rhythms
-- **[[Monitor Defibrillator]]** — defibrillation, sync cardioversion, pacing, alarms, 38 medications
-- **[[Capnography]]** — 19 EtCO₂ patterns
+- **[[Monitor Defibrillator]]** — device looks, defibrillation, sync cardioversion, pacing, alarms, 38 medications and medication groups
+- **[[Capnography]]** — 19 EtCO₂ patterns, in mmHg or kPa
 - **[[Scenarios]]** — ~200 cases across ACLS · PALS · NRP
-- **[[Remote Control App]]** — control a session from your phone
+- **[[Remote Control App]]** — control a session from your phone, over Wi‑Fi or Bluetooth
 - **[[CPR Hardware and Bluetooth]]** — live compression feedback
 
 ## 🛠 Make it your own

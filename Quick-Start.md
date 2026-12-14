@@ -8,9 +8,11 @@ Get your first simulation running in a few minutes.
 
 ## 1. Launch the app
 
-Open **DART Sim Pro**. On a tablet or computer it opens in the landscape monitor view; on a phone you get the compact portrait layout. See [[Interface Overview]].
+Open **DART Sim Pro**. On a tablet or computer it opens in the landscape monitor view; on a phone the Classic look uses a compact portrait layout. See [[Interface Overview]].
 
 The monitor starts in a default state, ready for you to drive.
+
+> 🖥️ **Optional — pick a device look.** Besides the Classic monitor, you can make the screen resemble the defibrillator or patient monitor your learners use: **Settings → Device look**. The new look opens the next time the app starts. See [[Interface Overview|Interface-Overview#device-looks]].
 
 ---
 

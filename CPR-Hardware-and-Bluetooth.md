@@ -35,13 +35,22 @@ Bluetooth needs permission on mobile platforms — allow it when prompted:
 
 | Platform | What you'll see |
 |---|---|
-| **Android** | Bluetooth and location permission prompts on first scan — both are required for BLE scanning (Android ties BLE discovery to location permission) |
+| **Android** | Bluetooth (shown as **Nearby devices** on Android 12 and later) and **Location** permission prompts on first scan — both are required for BLE scanning |
 | **iPhone / iPad** | A **Bluetooth** permission prompt — tap **Allow** |
 | **Windows / Mac** | Use the system Bluetooth settings; no in-app prompt |
 
 If you declined a prompt earlier, re-enable it in your device's Settings (**Privacy** → **Bluetooth**, and on Android also **Location**), then restart the app.
 
-> ℹ️ These are **Bluetooth** permissions — separate from the **Local Network** permission used by the [[Remote Control App]]. Connecting CPR hardware and connecting the Remote app are independent.
+> ℹ️ If you also connect the [[Remote Control App]] **over Bluetooth**, it uses this same Bluetooth permission. Over Wi‑Fi the Remote needs the **Local Network** permission instead. Connecting CPR hardware and connecting the Remote are otherwise independent.
+
+---
+
+## CPR panel and settings
+
+- **CCF score** — the CPR panels show the chest-compression fraction (**CCF score, %**) in large type, so it can be read from across the room.
+- **CPR no compression timeout** — in **Settings → CPR no compression timeout in seconds**: how long the CPR hardware may see no compressions before the CPR session ends and the display returns to the underlying pulse. The default is **5 seconds**, and it can be set as low as **2 seconds**. It applies to all supported CPR hardware.
+
+> ⚠️ At very slow compression rates, a 2‑second window can be shorter than the gap between compressions, so the display drops back to the pulse between them. Keep the 5‑second default unless you need it shorter.
 
 ---
 

@@ -19,7 +19,7 @@ Common problems and how to resolve them. If your issue isn't here, see [[Reporti
 
 On corporate, hospital, school, or public Wi-Fi, the Remote app often can't discover or connect to PRO.
 
-**If you're controlling from an iPhone or iPad, check the permission first.** The most common cause is the Remote app's **Local Network** permission being declined or missed on first launch — turn it on in **Settings → Privacy & Security → Local Network → DART Sim Pro Remote**, then reopen the app.
+**If you're controlling from an iPhone or iPad, check the permission first.** The most common cause is the Remote app's **Local Network** permission being declined or missed on first launch — turn it on in **Settings → Privacy & Security → Local Network → DART Sim Pro Remote**, then reopen the app. Connecting over Bluetooth? Check the **Bluetooth** permission on both devices instead (Android calls it **Nearby devices**).
 
 **If the permission is on** (or you're on Android), the network itself is likely blocking device-to-device traffic — **wireless client isolation** or **cross-subnet/VLAN separation**.
 
@@ -27,6 +27,7 @@ On corporate, hospital, school, or public Wi-Fi, the Remote app often can't disc
 
 - *"No apps found — waiting for beacons"* → the Remote app's permission, or a blocked discovery broadcast (UDP 8765).
 - *Finds PRO but won't connect* → connection port (TCP 8766) or a firewall is blocking it.
+- *DART Sim Pro doesn't appear under Bluetooth* → Bluetooth is off or its permission was declined on either device, the devices are out of range, DART Sim Pro is older than 26.12, or the Windows PC's Bluetooth adapter can't host the connection (use Wi‑Fi on that PC).
 
 See the full guide, port details, per-platform permission steps and hotspot instructions in **[[Remote Control App]]**.
 
@@ -69,13 +70,27 @@ If you don't have a backup, the content can't be recovered — take one from now
 
 - **iPad rotating out of landscape** — fixed in **26.09.04**; the iPad now stays locked in landscape.
 - **On-screen keyboard staying up after typing** — also fixed in **26.09.04**.
-- **Cramped layout on a phone** — phones use a compact portrait layout by design. For running a class, a tablet or computer is strongly recommended. See [[Interface Overview]].
+- **Cramped layout on a phone** — the Classic look uses a compact portrait layout on phones by design, and device looks open in landscape. For running a class, a tablet or computer is strongly recommended. See [[Interface Overview]].
+- **Chose a new device look but nothing changed** — the new look opens the **next time the app starts**. Close the app fully and reopen it.
+
+---
+
+## Keyboard shortcuts don't work
+
+1. **Check the keyboard is connected** — paired over Bluetooth, or plugged in by USB. On a tablet or phone, the shortcuts only work with a physical keyboard.
+2. **Close any open text box** — shortcuts pause while you're typing, so a vital-sign or scenario popup with the cursor in it will swallow the keys.
+3. **Update the app** — since **26.10.10**, shortcuts keep working after a popup opened from inside another popup, and holding a key no longer repeats it. Since **26.12.13**, on Windows they no longer fire while you type in a text box.
+4. **Check your keyboard has the keys** — compact "mini" keyboards sometimes drop **Delete** (pacer on/off) or the **arrow keys** (pacer mA).
+
+The full chart is on [[Interface Overview|Interface-Overview#keyboard-shortcuts]] and in the app's Help.
 
 ---
 
 ## Waveform or vital-sign oddities
 
 - **SpO₂ or blood-pressure waveform jumping after a scenario step change** — fixed in **26.09.04**.
+- **A pulse showing during VF or asystole** — fixed in **26.12.13**: the pulse now stays flat during VF and asystole, whatever heart rate is set.
+- **The energy shown after charging differs from the energy selected**, or **the Charge button keeps blinking** after the charger returns to Ready — both fixed in **26.12.13**.
 - **A restored custom rhythm shows no waveform** — backups taken before **26.09.04** didn't include the rhythm's beat-shape images. Re-take the backup on a current version.
 
 ---

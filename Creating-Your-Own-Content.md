@@ -15,6 +15,10 @@ Beyond the 37 stock [[ECG Rhythms]], you can create your own:
 - **Set the rate reference** so the rhythm scales correctly as heart rate changes.
 - **Organise rhythms into groups** so your custom set stays tidy and easy to find.
 
+### Draw your own ECG
+
+The online **[Rhythm Creator](https://ecg-simulator.com/Rhythm-Editor-Tool/)** lets you draw your own ECG tracing, and there's a **[tutorial video](https://youtu.be/0MbBeBrV0-Q)** showing how. Both are linked from a section in DART Sim Pro's **Settings**, so you can open them straight from the app.
+
 This is how you create teaching-specific patterns — a local protocol's example tracing, an unusual morphology, or a rhythm from a real (de-identified) case.
 
 ---
@@ -56,6 +60,17 @@ Chain the steps together and you have a case that deteriorates, responds to trea
 ## Custom medications
 
 Add drugs beyond the 38 stock medications, each with its own administration routes and dose units — IV/IO, infusion pump, oral, endotracheal or gastric tube. Useful for local formulary differences or drugs specific to your curriculum.
+
+### Medication groups
+
+Organise medications into your own **groups**, each shown as a tab on the Meds window — an ACLS tab, a PALS tab, one per profession:
+
+- **Create, rename and remove groups** with the **Groups** key on the Meds window, or in **Settings → Medication Groups → Manage**.
+- **Choose built-in medications** for each group by ticking them. A built-in medication can appear in as many groups as you like.
+- **Add your own medications from a group's tab.** Each one belongs to that group and is **highlighted**, so you can tell it apart from the built-in ones.
+- The **Stock** tab lists every built-in medication and is **read-only**, so it's safe to use during a running scenario.
+
+Medications you added before groups existed were moved into a group called **My Medications** automatically, so nothing was lost.
 
 Everything given during a case, stock or custom, appears in the **medication log** for the debrief.
 

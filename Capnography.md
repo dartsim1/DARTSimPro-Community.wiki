@@ -13,10 +13,14 @@ For the capnography channel you control:
 | Setting | What it does |
 |---|---|
 | **Waveform pattern** | The shape of the capnogram (see the library below) |
-| **EtCO₂ value (mmHg)** | The numeric end-tidal reading shown on the monitor |
+| **EtCO₂ value** | The numeric end-tidal reading shown on the monitor, in **mmHg or kPa** (see below) |
 | **Respiratory rate** | Breaths per minute driving the waveform |
 
 Setting the pattern to **None** removes the capnography trace entirely — useful for a patient who isn't yet intubated or monitored.
+
+### mmHg or kPa
+
+Choose the EtCO₂ unit in **Settings**. The monitor display, the entry popups, the scenario task editor and the alarm limits all follow it, with kPa shown to one decimal place. Switching the unit only changes how values are shown and entered — your stored values, scenarios and alarm limits stay exactly as they were.
 
 ---
 

@@ -37,6 +37,8 @@ You install the app, then activate it with your license. For activation steps, s
 - A stable **Wi‑Fi / local network** connection is recommended, especially when using the Remote Control app or CPR hardware.
 - Keep the app updated to stay current with the latest BLS / ACLS / PALS guidelines and fixes.
 
+**Language** — DART Sim Pro is available in **English** and **Spanish**. It follows your device's language: Spanish when the system is set to Spanish, otherwise English. There's no language setting in the app.
+
 ---
 
 ## ✅ After installing
